@@ -5,18 +5,27 @@
 
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Construo e evoluo sistemas pensando além do código. Java, Spring Boot, Angular e bancos relacionais.">
+
         <meta property="og:type" content="website">
         <meta property="og:title" content="Carlos Eduardo | Desenvolvedor de Software">
-        <meta property="og:description" content="Conheça minha trajetória, conhecimentos e projetos em desenvolvimento de software.">
+        <meta property="og:description" content="Construo e evoluo sistemas pensando além do código. Java, Spring Boot, Angular e bancos relacionais.">
         <meta property="og:image" content="https://carlos-melo.github.io/portifolio/assets/images/og-image.webp">
         <meta property="og:url" content="https://carlos-melo.github.io/portifolio/">
         <meta property="og:site_name" content="Carlos Eduardo">
+        <meta name="twitter:card" content="summary_large_image">
 
         <link rel="icon" type="image/png" href="assets/favicon/favicon.png">
         <link rel="stylesheet" href="css/style.css">
+
+        <!-- Marca que o JS esta ativo. Sem isso, as secoes .reveal nascem
+             visiveis e o site funciona mesmo se o script falhar. -->
+        <script>document.documentElement.classList.add('js');</script>
     </head>
 
-    <body>    
+    <body>
+        <a class="skip-link" href="#projetos">Ir para os projetos</a>
+
         <nav class="nav">
             <div class="container nav-inner">
                 <a class="logo" href="#home">Carlos<span>.dev</span></a>
@@ -99,11 +108,11 @@
                         <div class="stats">
                             <div class="stat">
                                 <strong>Java</strong>
-                                <span>Backend & APIs</span>
+                                <span>Backend &amp; APIs</span>
                             </div>
                             <div class="stat">
                                 <strong>Spring</strong>
-                                <span>Aplicações & APIs</span>
+                                <span>Aplicações &amp; APIs</span>
                             </div>
                             <div class="stat">
                                 <strong>Angular</strong>
@@ -111,42 +120,17 @@
                             </div>
                             <div class="stat">
                                 <strong>PostgreSQL</strong>
-                                <span>Dados & modelagem</span>
+                                <span>Dados &amp; modelagem</span>
                             </div>
                             <div class="stat">
                                 <strong>Oracle</strong>
-                                <span>PL/SQL & sistemas legados</span>
+                                <span>PL/SQL &amp; sistemas legados</span>
                             </div>
                             <div class="stat">
                                 <strong>Docker</strong>
-                                <span>Ambientes & aplicações</span>
+                                <span>Ambientes &amp; aplicações</span>
                             </div>
                         </div>
-                    </div>
-                </div>
-            </section>
-
-            <section id="conhecimentos" class="reveal">
-                <div class="container">
-                    <div class="section-head">
-                        <h2>Conhecimentos</h2>
-                        <p>Ferramentas e tecnologias que fazem parte do meu dia a dia de desenvolvimento.</p>
-                    </div>
-                    <div class="skills">
-                        <span class="skill">Java</span>
-                        <span class="skill">Oracle</span>
-                        <span class="skill">Spring Boot</span>
-                        <span class="skill">Spring Security</span>
-                        <span class="skill">JPA / Hibernate</span>
-                        <span class="skill">REST APIs</span>
-                        <span class="skill">Angular</span>
-                        <span class="skill">TypeScript</span>
-                        <span class="skill">HTML & SCSS</span>
-                        <span class="skill">PostgreSQL</span>
-                        <span class="skill">Flyway</span>
-                        <span class="skill">Docker</span>
-                        <span class="skill">Git</span>
-                        <span class="skill">Swagger / OpenAPI</span>
                     </div>
                 </div>
             </section>
@@ -155,7 +139,7 @@
                 <div class="container">
                     <div class="section-head">
                         <h2>Projetos</h2>
-                        <p>Projetos, ideias e experimentos pessoais, que estão sendo desenvolvidos e/ou já estão sendo utilizados.</p>
+                        <p>Projetos pessoais em desenvolvimento ou já em uso. Clique em um deles para ver o problema que resolve e as decisões técnicas por trás.</p>
                     </div>
                     <div class="projects" id="projects-container"></div>
                 </div>
@@ -174,13 +158,14 @@
                         <div class="event">
                             <small>2026 — ATUALMENTE</small>
                             <h3>
-                                Desenvolvedor Pleno · Basis
+                                Desenvolvedor · Basis <span class="event-extra">(alocado na SAD-PE)</span>
                             </h3>
                             <p>
-                                Atualmente atuo como Desenvolvedor Pleno pela
-                                Basis, trabalhando dentro da SAD-PE, contribuindo
-                                com o desenvolvimento e evolução de soluções de
-                                software.
+                                Desenvolvimento e evolução de sistemas de gestão de
+                                pessoas do estado, com forte atuação em Oracle e
+                                PL/SQL: procedures, consultas sobre bases legadas de
+                                grande volume, extração de DDL e DML e migração de
+                                dados entre ambientes de homologação e produção.
                             </p>
                         </div>
                         <div class="event">
@@ -189,11 +174,12 @@
                                 Desenvolvedor · MV
                             </h3>
                             <p>
-                                Iniciei minha trajetória como Desenvolvedor Júnior
-                                e evoluí profissionalmente até a posição de
-                                Desenvolvedor Sênior, atuando principalmente na
-                                manutenção e evolução de sistemas legados voltados
-                                para a área da saúde.
+                                Entrei como Desenvolvedor Júnior e evoluí até
+                                Desenvolvedor Sênior ao longo de quatro anos,
+                                atuando na manutenção e evolução de sistemas
+                                legados da área da saúde — integrações, correção
+                                de regras de negócio críticas e trabalho contínuo
+                                sobre bases de dados em produção.
                             </p>
                         </div>
                         <div class="event">
@@ -244,7 +230,7 @@
                         <div class="contact-row">
                             <span>LinkedIn</span>
                             <a
-                                href="https://www.linkedin.com/in/carlos-eduardo-337298164 "
+                                href="https://www.linkedin.com/in/carlos-eduardo-337298164"
                                 target="_blank"
                                 rel="noopener noreferrer">
                                 linkedin.com/in/carlos-eduardo-337298164
@@ -257,28 +243,26 @@
         </main>
         <footer class="container"><span>© 2026 Carlos Eduardo</span><span>Software Developer</span></footer>
 
-        <div class="modal" id="modal">
+        <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
             <div class="modal-box">
                 <div class="modal-img">
                     <img id="modalImage" src="" alt="">
                 </div>
                 <div class="modal-content">
-                    <button class="close" id="closeModal">×</button>
-                    <span class="tag">Projeto</span>
+                    <button class="close" id="closeModal" type="button" aria-label="Fechar">×</button>
+
                     <h2 id="modalTitle"></h2>
-                    <p id="modalDesc"></p>
-                    <div
-                        class="modal-gallery"
-                        id="modalGallery">
-                    </div>
-                    <div
-                        class="stack"
-                        id="modalStack">
-                    </div>
+                    <p class="modal-tagline" id="modalTagline"></p>
+                    <p class="modal-meta" id="modalMeta"></p>
+
+                    <div class="modal-gallery" id="modalGallery"></div>
+                    <div class="modal-blocks" id="modalBlocks"></div>
+
+                    <div class="stack" id="modalStack"></div>
+                    <div class="modal-links" id="modalLinks"></div>
                 </div>
             </div>
         </div>
-
 
         <script type="module" src="js/main.js"></script>
     </body>
